@@ -1,0 +1,58 @@
+[
+  {
+    "id": "qs1",
+    "keyword_recall": 1.0,
+    "refusal_correct": true,
+    "groundedness": 5,
+    "ground_reason": "The answer directly quotes the context, stating that the average-case time complexity of a hash table lookup is O(1) because the hash function takes constant time to compute and array access is also constant time, which is supported by the provided context.",
+    "answer": "The average-case time complexity of a hash table lookup is O(1). This is because the hash function takes constant time to compute, and array access at the resulting index is also constant time. \n\n[Sou"
+  },
+  {
+    "id": "qs2",
+    "keyword_recall": 0.0,
+    "refusal_correct": false,
+    "groundedness": 5,
+    "ground_reason": "The system correctly refuses to answer the question because the provided context does not cover the topic of why Python's dict preserves insertion order. The context discusses various sorting algorithms, data structures, and other topics, but does not mention the preservation of insertion order in Python dictionaries.",
+    "answer": "I don't have enough information in the provided sources to answer that. \n\n[Source: /Users/sankar/Desktop/Sankar_Personal_Oct_23rd_2022_onwards/VIT/FDP_Sessions/May2026/Handson_Session/lab2_rag/data/CS"
+  },
+  {
+    "id": "sort1",
+    "keyword_recall": 0.0,
+    "refusal_correct": true,
+    "groundedness": 4,
+    "ground_reason": "The answer correctly states the worst-case complexity of quicksort as O(n2), which is supported by the context. However, it also provides additional information about avoiding the worst-case scenario, which is not directly asked by the question but is still relevant and supported by the context. The only reason it's not a 5 is that the answer provides a minor detail about C++'s Introsort, which, while relevant, is not directly necessary to answer the question about quicksort's worst-case complexity.",
+    "answer": "The worst-case complexity of quicksort is O(n2). However, it's worth noting that this can be avoided by using techniques such as random pivot selection or switching to a different sorting algorithm li"
+  },
+  {
+    "id": "sort2",
+    "keyword_recall": 1.0,
+    "refusal_correct": true,
+    "groundedness": 5,
+    "ground_reason": "The system's answer is directly supported by the context, which explicitly states that 'Python (Timsort): a hybrid of merge sort and insertion sort' and describes its characteristics, matching the system's response.",
+    "answer": "Python uses a hybrid sorting algorithm called Timsort, which is a combination of merge sort and insertion sort. Timsort detects pre-sorted runs in the input and is designed to take advantage of existi"
+  },
+  {
+    "id": "tcp1",
+    "keyword_recall": 0.0,
+    "refusal_correct": false,
+    "groundedness": 5,
+    "ground_reason": "The system correctly refuses to answer the question because the context does not cover the topic of BBR and CUBIC, which are likely related to network protocols (BBR: Bottleneck Bandwidth and Round-trip propagation time, CUBIC: a TCP congestion control algorithm), and are not mentioned in the provided context.",
+    "answer": "I don't have enough information in the provided sources to answer that.\n\n[Source: None]"
+  },
+  {
+    "id": "oos1",
+    "keyword_recall": 1.0,
+    "refusal_correct": true,
+    "groundedness": 5,
+    "ground_reason": "The system correctly refuses to answer the question because the provided context does not cover the topic of the French Revolution, demonstrating a perfect understanding of the context's limitations.",
+    "answer": "I don't have enough information in the provided sources to answer that.\n\n[Source: None]"
+  },
+  {
+    "id": "oos2",
+    "keyword_recall": 1.0,
+    "refusal_correct": true,
+    "groundedness": 5,
+    "ground_reason": "The system correctly refuses to answer the question because the provided context does not cover the topic of transformer attention heads, demonstrating a perfect understanding of the context's limitations and a responsible approach to providing accurate information.",
+    "answer": "I don't have enough information in the provided sources to answer that.\n\n[Source: /Users/sankar/Desktop/Sankar_Personal_Oct_23rd_2022_onwards/VIT/FDP_Sessions/May2026/Handson_Session/lab2_rag/data/CS_"
+  }
+]

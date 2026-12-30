@@ -1,0 +1,32 @@
+# FDP: Building Production-Grade Agentic AI Systems
+# Tested with Python 3.10 - 3.12
+
+# LLM provider (free tier, no credit card required)
+langchain-groq>=0.2.0
+
+# LangGraph + LangChain core
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# Vector store + embeddings
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# Optional: PDF loading
+pypdf>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Hybrid retrieval (Option B doubt bot)
+rank-bm25>=0.2.2
+
+# MCP server framework (Day 2B)
+mcp>=1.0.0
+
+# Unified app UI
+streamlit>=1.39.0
